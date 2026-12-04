@@ -1,0 +1,6 @@
+PyQt6
+pyautogui
+pyperclip
+winocr
+Pillow
+pyinstaller
