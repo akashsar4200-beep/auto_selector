@@ -25,7 +25,7 @@ jobs:
 
       - name: Build EXE with PyInstaller
         run: |
-          pyinstaller --noconsole --onefile --collect-all winocr --name AutoSelector auto_selector.py
+          pyinstaller --noconsole --onefile --collect-all winocr --collect-all winsdk --name AutoSelector auto_selector.py
 
       - name: Upload EXE Artifact
         uses: actions/upload-artifact@v4
